@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="526" height="358" viewBox="0 0 526 358" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<title>req [Package] MechanicsRequirements [Parts and budget]</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="4" y="4" width="518" height="350" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<path d="M4,26H333L343,16V4" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="12.0" y="19" font-size="12" xml:space="preserve" font-weight="bold">req</text>
+<text x="30.7" y="19" font-size="12" xml:space="preserve"> [Package] MechanicsRequirements </text>
+<text x="226.1" y="19" font-size="12" xml:space="preserve">[ Parts and budget ]</text>
+<g transform="translate(28,50)">
+<rect x="85.0" y="0.0" width="300.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M85.0,43.0h300.0" stroke="#000000"/>
+<rect x="0.0" y="171.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M0.0,214.0h228.0" stroke="#000000"/>
+<rect x="242.0" y="171.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M242.0,214.0h228.0" stroke="#000000"/>
+<polyline points="114.0,171.0 114.0,141.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="356.0,171.0 356.0,141.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="114.0,141.0 356.0,141.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="235.0,141.0 235.0,109.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<text x="235.0" y="17.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="235.0" y="32.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">parts we can make</text>
+<text x="93.0" y="57.0" font-size="11" fill="#000000">Id = &quot;P-2&quot;</text>
+<text x="93.0" y="71.0" font-size="11" fill="#000000">Text = &quot;Our own parts shall be 3D printed on a Bambu</text>
+<text x="93.0" y="85.0" font-size="11" fill="#000000">Lab X2D, within 235 x 256 x 256 mm, or cut from sheet.</text>
+<text x="93.0" y="99.0" font-size="11" fill="#000000">All other parts shall be standard parts.&quot;</text>
+<text x="114.0" y="188.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="114.0" y="203.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">budget</text>
+<text x="8.0" y="228.0" font-size="11" fill="#000000">Id = &quot;P-5&quot;</text>
+<text x="8.0" y="242.0" font-size="11" fill="#000000">Text = &quot;All bought parts and materials for</text>
+<text x="8.0" y="256.0" font-size="11" fill="#000000">one proof of concept of the whole bin shall</text>
+<text x="8.0" y="270.0" font-size="11" fill="#000000">cost at most 50 EUR together.&quot;</text>
+<text x="356.0" y="188.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="356.0" y="203.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">servo motors</text>
+<text x="250.0" y="228.0" font-size="11" fill="#000000">Id = &quot;P-6&quot;</text>
+<text x="250.0" y="242.0" font-size="11" fill="#000000">Text = &quot;The proof of concept shall use two</text>
+<text x="250.0" y="256.0" font-size="11" fill="#000000">MG995 servo motors (180 degrees, 10 kg</text>
+<text x="250.0" y="270.0" font-size="11" fill="#000000">cm).&quot;</text>
+<polyline points="239.5,118.0 235.0,109.0 230.5,118.0" fill="none" stroke="#000000"/>
+<text x="243.0" y="129.0" font-size="11" fill="#000000">«deriveReqt»</text>
+</g></svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="344" viewBox="0 0 768 344" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<title>req [Package] MechanicsRequirements [Waste bags]</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="4" y="4" width="760" height="336" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<path d="M4,26H305L315,16V4" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="12.0" y="19" font-size="12" xml:space="preserve" font-weight="bold">req</text>
+<text x="30.7" y="19" font-size="12" xml:space="preserve"> [Package] MechanicsRequirements </text>
+<text x="226.1" y="19" font-size="12" xml:space="preserve">[ Waste bags ]</text>
+<g transform="translate(28,50)">
+<rect x="206.0" y="0.0" width="300.0" height="95.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M206.0,43.0h300.0" stroke="#000000"/>
+<rect x="0.0" y="157.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M0.0,200.0h228.0" stroke="#000000"/>
+<rect x="242.0" y="157.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M242.0,200.0h228.0" stroke="#000000"/>
+<rect x="484.0" y="157.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M484.0,200.0h228.0" stroke="#000000"/>
+<polyline points="114.0,157.0 114.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="356.0,157.0 356.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="598.0,157.0 598.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="114.0,127.0 598.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="356.0,127.0 356.0,95.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<text x="356.0" y="17.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="356.0" y="32.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">own bag per compartment</text>
+<text x="214.0" y="57.0" font-size="11" fill="#000000">Id = &quot;B-1&quot;</text>
+<text x="214.0" y="71.0" font-size="11" fill="#000000">Text = &quot;Each compartment shall be able to use its own</text>
+<text x="214.0" y="85.0" font-size="11" fill="#000000">waste bag.&quot;</text>
+<text x="114.0" y="174.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="114.0" y="189.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">bag stays in place</text>
+<text x="8.0" y="214.0" font-size="11" fill="#000000">Id = &quot;B-2&quot;</text>
+<text x="8.0" y="228.0" font-size="11" fill="#000000">Text = &quot;A bag shall stay fixed and open</text>
+<text x="8.0" y="242.0" font-size="11" fill="#000000">along its whole edge with a load of 5 kg (5</text>
+<text x="8.0" y="256.0" font-size="11" fill="#000000">L of liquid).&quot;</text>
+<text x="356.0" y="174.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="356.0" y="189.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">quick bag change</text>
+<text x="250.0" y="214.0" font-size="11" fill="#000000">Id = &quot;B-3&quot;</text>
+<text x="250.0" y="228.0" font-size="11" fill="#000000">Text = &quot;One bag shall be changed without</text>
+<text x="250.0" y="242.0" font-size="11" fill="#000000">tools in at most 30 s, while the other bags</text>
+<text x="250.0" y="256.0" font-size="11" fill="#000000">stay in place.&quot;</text>
+<text x="598.0" y="174.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="598.0" y="189.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">bags from the shop</text>
+<text x="492.0" y="214.0" font-size="11" fill="#000000">Id = &quot;B-4&quot;</text>
+<text x="492.0" y="228.0" font-size="11" fill="#000000">Text = &quot;The compartments shall take</text>
+<text x="492.0" y="242.0" font-size="11" fill="#000000">common bags from the shop, not bags</text>
+<text x="492.0" y="256.0" font-size="11" fill="#000000">made to order.&quot;</text>
+<polyline points="360.5,104.0 356.0,95.0 351.5,104.0" fill="none" stroke="#000000"/>
+<text x="364.0" y="115.0" font-size="11" fill="#000000">«deriveReqt»</text>
+</g></svg>
