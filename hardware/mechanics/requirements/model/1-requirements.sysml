@@ -15,9 +15,9 @@ package MechanicsRequirements {
 
 	package Mechanism {
 		requirement <'M-1'> 'right compartment' { doc /* The mechanism shall drop the object into the compartment it is told: metal, plastic, paper or household waste. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
-		requirement <'M-2'> 'reach every compartment' { doc /* The mechanism shall reach all four compartments, 90 degrees apart, with servo motors that turn 180 degrees. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
+		requirement <'M-2'> 'reach every compartment' { doc /* The mechanism shall reach all four compartments with servo motors that turn 180 degrees: the plate turns by 90 degrees and tilts to both sides. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
 		requirement <'M-3'> 'movement time' { doc /* The object shall be in its compartment at most 2.0 s after the movement starts. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
-		requirement <'M-4'> 'torque reserve' { doc /* Each motor shall have at least 1.5 times the torque that a full bottle or a full can needs, wherever it lies on the plate. */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::calculation; }
+		requirement <'M-4'> 'torque reserve' { doc /* At every moment of a movement, each motor shall have at least 1.5 times the torque that a full bottle or a full can needs, at the speed that it has then. */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::calculation; }
 		requirement <'M-5'> 'reliable movement' { doc /* The object shall fall into the named compartment in at least 98 % of 100 cycles. */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::test; }
 		requirement <'M-6'> 'survives a jam' { doc /* No part shall break or bend for good when the plate is blocked while the motors push. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
 		requirement <'M-7'> 'small objects' { doc /* Objects of 30 mm or more, such as a bottle cap, shall not stay on the plate or get caught in the mechanism. */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::test; }
@@ -39,16 +39,17 @@ package MechanicsRequirements {
 	}
 
 	package Objects {
-		requirement <'O-1'> 'largest object' { doc /* The largest object shall be a 0.5 L water bottle. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
+		requirement <'O-1'> 'largest object' { doc /* The largest object of the prototype shall be a 0.5 L water bottle. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
 		requirement <'O-2'> 'reference bottle' { doc /* The design shall use a cylinder of 70 mm diameter and 230 mm length as the largest object (a bottle that is not crushed). */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::inspection; }
 		requirement <'O-3'> 'free path' { doc /* The reference bottle shall reach each compartment 50 times in a row without a jam and shall fit completely below the mechanism. */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::test; }
 		requirement <'O-4'> 'any waste' { doc /* The mechanism shall take any waste that people throw away, up to the size of the largest object, also full bottles. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
 		requirement <'O-5'> 'object mass' { doc /* The mechanism shall move a full 0.5 L bottle, up to 0.55 kg. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
 		requirement <'O-6'> 'any condition' { doc /* Wet, dirty, soft, flat and crushed objects shall reach the named compartment like clean and whole ones. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
+		requirement <'O-7'> 'final product' { doc /* The final product shall take objects of up to 25 x 25 x 25 cm. This does not apply to the prototype. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
 	}
 
 	package Production {
-		requirement <'P-1'> 'proof of concept' { doc /* The proof of concept shall be the design in mechanics/models: a bucket with two crossed separators and a plate that turns and tilts above them. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::demonstration; }
+		requirement <'P-1'> 'proof of concept' { doc /* The proof of concept shall be the design in mechanics/models: a bucket with two crossed separators and a plate above them that turns and tilts to both sides. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::demonstration; }
 		requirement <'P-2'> 'parts we can make' { doc /* Our own parts shall be 3D printed on a Bambu Lab X2D, within 235 x 256 x 256 mm, or cut from sheet. All other parts shall be standard parts. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::inspection; }
 		requirement <'P-3'> 'separate modules' { doc /* The mechanism and the separators shall come out of the bucket separately, with standard screws. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::demonstration; }
 		requirement <'P-4'> 'easy to clean' { doc /* The plate and the separators shall be cleaned with a damp cloth, without removing the motors. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::demonstration; }
@@ -78,6 +79,7 @@ package MechanicsRequirements {
 	#derivation connection { end #original ::> Objects::'largest object'; end #derive ::> Objects::'reference bottle'; }
 	#derivation connection { end #original ::> Objects::'largest object'; end #derive ::> Objects::'free path'; }
 	#derivation connection { end #original ::> Objects::'largest object'; end #derive ::> Objects::'any waste'; }
+	#derivation connection { end #original ::> Objects::'largest object'; end #derive ::> Objects::'final product'; }
 	#derivation connection { end #original ::> Objects::'any waste'; end #derive ::> Objects::'object mass'; }
 	#derivation connection { end #original ::> Objects::'any waste'; end #derive ::> Objects::'any condition'; }
 	#derivation connection { end #original ::> Capacity::'20 litres in four compartments'; end #derive ::> Capacity::'usable volume'; }
