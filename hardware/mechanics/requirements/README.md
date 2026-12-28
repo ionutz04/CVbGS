@@ -59,10 +59,11 @@ The table shows the worst moment of each movement: torque needed, torque that th
 
 1. **Guide around the plate (O-3, lid in #7).** The plate and a 230 mm bottle on it need a free circle of about 245 mm when they turn, the bucket is only 231 mm wide. Objects leave the plate with a speed towards the rim, and a large one can hit it or fall outside. The cover needs an inner wall that leads them into the bucket.
 2. **How an object lands on the plate (O-2).** Between the side walls there are 150 mm, so a 230 mm bottle must land along the plate, not across it. The opening in the lid must give this direction.
-3. **Motor in the model (P-6).** The model still shows a servo of 20 kg cm. Compare its size, screw holes and shaft with a real MG995 before printing.
-4. **Volume (C-2).** The separators describe a bucket of about 21 L, 5.3 L per compartment up to the top of the walls. The 5 L are reached only about 16 mm below the top.
-5. **Cardboard (C-4).** Until the separators are plastic, tests with liquid need a waterproof bag in each compartment.
-6. **Final product (O-7).** It must take objects of 25 x 25 x 25 cm, and 2 kg is proposed in issue #1. Two MG995 cannot do this (see the calculation): it needs stronger motors, tested with the heaviest object, and another size. The prototype keeps its two MG995.
+3. **Horn and holes of the motor (P-6).** The model follows the datasheet of the MG995 ([sizes](../models/README.md#the-mg995-in-the-model)). The holes in the ears, the teeth and the height of a metal horn are not in it. A horn that is less high needs a washer under it.
+4. **Range of the motor (M-2).** The shop says 180 degrees, the datasheet about 120. The mechanism needs 90 degrees to turn and 100 to tilt (50 to each side), so both are enough.
+5. **Volume (C-2).** The separators describe a bucket of about 21 L, 5.3 L per compartment up to the top of the walls. The 5 L are reached only about 16 mm below the top.
+6. **Cardboard (C-4).** Until the separators are plastic, tests with liquid need a waterproof bag in each compartment.
+7. **Final product (O-7).** It must take objects of 25 x 25 x 25 cm, and 2 kg is proposed in issue #1. Two MG995 cannot do this (see the calculation): it needs stronger motors, tested with the heaviest object, and another size. The prototype keeps its two MG995.
 
 ## Not here
 
