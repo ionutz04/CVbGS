@@ -31,7 +31,7 @@ Rows 1 to 3 and 6 together: 51.16 lei.
 
 | Part | Needed | Note |
 |---|---|---|
-| Servo motor MG995 | 2, **buy one first** and do the [test](MG995_TEST.md) | [eMAG](https://www.emag.ro/motor-servo-mg995-11kg-180grade-ai209-s296/pd/DZSHBRBBM/), 25.04 each |
+| Servo motor MG995 | 2 | [eMAG](https://www.emag.ro/motor-servo-mg995-11kg-180grade-ai209-s296/pd/DZSHBRBBM/), 25.04 each |
 | Round metal servo horn, 20 mm, 25 teeth, M3 threads | 2 | not the plastic one from the box. Compare the teeth with the real motor |
 | Screw M3 x 8 pan head | 4 | turning horn. Often sold with the horn. [Hornbach, 100 for 13.12](https://www.hornbach.ro/p/suruburi-metrice-cu-cap-bombat-cruce-dresselhaus-3x8-mm-din7985-otel-zincat-100-bucati/3831255/) |
 | Screw M3 x 10 pan head | 4 | tilting horn |

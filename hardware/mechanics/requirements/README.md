@@ -14,7 +14,7 @@ What the mechanics must do: the mechanism, the bucket with its separators and th
 |---|---|
 | Sorting mechanism | a plate that turns by 90 degrees and tilts to both sides, with two MG995 servo motors (`mechanics/models`) |
 | Full size or scaled | scaled: a bucket of 20 L, objects up to a 0.5 L bottle |
-| Motor torque | see the calculation, with the torque that the motor loses with speed: enough for 0.55 kg anywhere on the plate. Still to be confirmed with a [test](../MG995_TEST.md) |
+| Motor torque | see the calculation, with the torque that the motor loses with speed: enough for 0.55 kg anywhere on the plate. By calculation only, there is no separate motor test for the prototype |
 | Movement within 2.0 s | see the calculation: fits |
 
 ## How the mechanism works
@@ -62,7 +62,7 @@ The table shows the worst moment of each movement: torque needed, torque that th
 3. **Motor in the model (P-6).** The model still shows a servo of 20 kg cm. Compare its size, screw holes and shaft with a real MG995 before printing.
 4. **Volume (C-2).** The separators describe a bucket of about 21 L, 5.3 L per compartment up to the top of the walls. The 5 L are reached only about 16 mm below the top.
 5. **Cardboard (C-4).** Until the separators are plastic, tests with liquid need a waterproof bag in each compartment.
-6. **Final product (O-7).** It must take objects of 25 x 25 x 25 cm, and 2 kg is proposed in issue #1. Two MG995 cannot do this (see the calculation): it needs other motors and another size.
+6. **Final product (O-7).** It must take objects of 25 x 25 x 25 cm, and 2 kg is proposed in issue #1. Two MG995 cannot do this (see the calculation): it needs stronger motors, tested with the heaviest object, and another size. The prototype keeps its two MG995.
 
 ## Not here
 
