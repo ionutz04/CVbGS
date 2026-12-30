@@ -16,7 +16,8 @@ For one proof of concept, built into the Tazetta 20 L bucket.
 | Waste bag 20 L, 44 x 50 cm | 4 |
 | Cardboard 4 mm, 301 x 380 mm | 1 |
 | Cardboard 4 mm, 231 x 380 mm | 1 |
-| PETG for the printed parts | at most 1.4 kg |
+| Cardboard for the tilting plate, about 180 x 155 mm, with two side walls | 1 |
+| PLA for the printed parts, without the plate | about 320 g |
 
 ## Check before buying or cutting
 
