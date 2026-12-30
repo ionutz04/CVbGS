@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="768" height="529" viewBox="0 0 768 529" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="529" viewBox="0 0 1010 529" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
 <title>req [Package] MechanicsRequirements [Main requirements]</title>
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="4" y="4" width="760" height="521" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<rect x="4" y="4" width="1002" height="521" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
 <path d="M4,26H341L351,16V4" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
 <text x="12.0" y="19" font-size="12" xml:space="preserve" font-weight="bold">req</text>
 <text x="30.7" y="19" font-size="12" xml:space="preserve"> [Package] MechanicsRequirements </text>
@@ -13,24 +13,27 @@
 <path d="M242.0,43.0h228.0" stroke="#000000"/>
 <rect x="484.0" y="0.0" width="228.0" height="95.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
 <path d="M484.0,43.0h228.0" stroke="#000000"/>
-<rect x="206.0" y="171.0" width="300.0" height="95.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
-<path d="M206.0,214.0h300.0" stroke="#000000"/>
+<rect x="726.0" y="0.0" width="228.0" height="95.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M726.0,43.0h228.0" stroke="#000000"/>
+<rect x="327.0" y="171.0" width="300.0" height="95.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M327.0,214.0h300.0" stroke="#000000"/>
 <polyline points="114.0,109.0 114.0,139.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
 <polyline points="356.0,95.0 356.0,139.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
 <polyline points="598.0,95.0 598.0,139.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
-<polyline points="114.0,139.0 598.0,139.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
-<polyline points="356.0,139.0 356.0,171.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
-<rect x="0.0" y="328.0" width="228.0" height="95.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
-<path d="M0.0,371.0h228.0" stroke="#000000"/>
-<rect x="242.0" y="328.0" width="228.0" height="123.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
-<path d="M242.0,371.0h228.0" stroke="#000000"/>
-<rect x="484.0" y="328.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
-<path d="M484.0,371.0h228.0" stroke="#000000"/>
-<polyline points="114.0,328.0 114.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
-<polyline points="356.0,328.0 356.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
-<polyline points="598.0,328.0 598.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
-<polyline points="114.0,298.0 598.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
-<polyline points="356.0,298.0 356.0,266.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="840.0,95.0 840.0,139.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="114.0,139.0 840.0,139.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="477.0,139.0 477.0,171.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<rect x="121.0" y="328.0" width="228.0" height="123.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M121.0,371.0h228.0" stroke="#000000"/>
+<rect x="363.0" y="328.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M363.0,371.0h228.0" stroke="#000000"/>
+<rect x="605.0" y="328.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M605.0,371.0h228.0" stroke="#000000"/>
+<polyline points="235.0,328.0 235.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="477.0,328.0 477.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="719.0,328.0 719.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="235.0,298.0 719.0,298.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="477.0,298.0 477.0,266.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
 <text x="114.0" y="17.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
 <text x="114.0" y="32.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">right compartment</text>
 <text x="8.0" y="57.0" font-size="11" fill="#000000">Id = &quot;M-1&quot;</text>
@@ -47,31 +50,37 @@
 <text x="492.0" y="57.0" font-size="11" fill="#000000">Id = &quot;B-1&quot;</text>
 <text x="492.0" y="71.0" font-size="11" fill="#000000">Text = &quot;Each compartment shall be able to</text>
 <text x="492.0" y="85.0" font-size="11" fill="#000000">use its own waste bag.&quot;</text>
-<text x="356.0" y="188.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
-<text x="356.0" y="203.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">sorting mechanics</text>
-<text x="214.0" y="228.0" font-size="11" fill="#000000">Id = &quot;R-0&quot;</text>
-<text x="214.0" y="242.0" font-size="11" fill="#000000">Text = &quot;The mechanics shall take one object at a time</text>
-<text x="214.0" y="256.0" font-size="11" fill="#000000">and move it into one of four compartments.&quot;</text>
-<polyline points="351.5,162.0 356.0,171.0 360.5,162.0" fill="none" stroke="#000000"/>
-<text x="364.0" y="159.0" font-size="11" fill="#000000">«deriveReqt»</text>
-<text x="114.0" y="345.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
-<text x="114.0" y="360.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">largest object</text>
-<text x="8.0" y="385.0" font-size="11" fill="#000000">Id = &quot;O-1&quot;</text>
-<text x="8.0" y="399.0" font-size="11" fill="#000000">Text = &quot;The largest object of the prototype</text>
-<text x="8.0" y="413.0" font-size="11" fill="#000000">shall be a 0.5 L water bottle.&quot;</text>
-<text x="356.0" y="345.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
-<text x="356.0" y="360.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">proof of concept</text>
-<text x="250.0" y="385.0" font-size="11" fill="#000000">Id = &quot;P-1&quot;</text>
-<text x="250.0" y="399.0" font-size="11" fill="#000000">Text = &quot;The proof of concept shall be the</text>
-<text x="250.0" y="413.0" font-size="11" fill="#000000">design in mechanics/models: a bucket with</text>
-<text x="250.0" y="427.0" font-size="11" fill="#000000">two crossed separators and a plate above</text>
-<text x="250.0" y="441.0" font-size="11" fill="#000000">them that turns and tilts to both sides.&quot;</text>
-<text x="598.0" y="345.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
-<text x="598.0" y="360.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">no harm to people</text>
-<text x="492.0" y="385.0" font-size="11" fill="#000000">Id = &quot;H-1&quot;</text>
-<text x="492.0" y="399.0" font-size="11" fill="#000000">Text = &quot;The mechanics shall not hurt</text>
-<text x="492.0" y="413.0" font-size="11" fill="#000000">anyone in normal use, when a bag is</text>
-<text x="492.0" y="427.0" font-size="11" fill="#000000">changed or when the plate is jammed.&quot;</text>
-<polyline points="360.5,275.0 356.0,266.0 351.5,275.0" fill="none" stroke="#000000"/>
-<text x="364.0" y="286.0" font-size="11" fill="#000000">«deriveReqt»</text>
+<text x="840.0" y="17.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="840.0" y="32.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">largest object</text>
+<text x="734.0" y="57.0" font-size="11" fill="#000000">Id = &quot;O-1&quot;</text>
+<text x="734.0" y="71.0" font-size="11" fill="#000000">Text = &quot;The largest object of the prototype</text>
+<text x="734.0" y="85.0" font-size="11" fill="#000000">shall be a 0.5 L water bottle.&quot;</text>
+<text x="477.0" y="188.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="477.0" y="203.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">sorting mechanics</text>
+<text x="335.0" y="228.0" font-size="11" fill="#000000">Id = &quot;R-0&quot;</text>
+<text x="335.0" y="242.0" font-size="11" fill="#000000">Text = &quot;The mechanics shall take one object at a time</text>
+<text x="335.0" y="256.0" font-size="11" fill="#000000">and move it into one of four compartments.&quot;</text>
+<polyline points="472.5,162.0 477.0,171.0 481.5,162.0" fill="none" stroke="#000000"/>
+<text x="485.0" y="159.0" font-size="11" fill="#000000">«deriveReqt»</text>
+<text x="235.0" y="345.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="235.0" y="360.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">proof of concept</text>
+<text x="129.0" y="385.0" font-size="11" fill="#000000">Id = &quot;P-1&quot;</text>
+<text x="129.0" y="399.0" font-size="11" fill="#000000">Text = &quot;The proof of concept shall be the</text>
+<text x="129.0" y="413.0" font-size="11" fill="#000000">design in mechanics/models: a bucket with</text>
+<text x="129.0" y="427.0" font-size="11" fill="#000000">two crossed separators and a plate above</text>
+<text x="129.0" y="441.0" font-size="11" fill="#000000">them that turns and tilts to both sides.&quot;</text>
+<text x="477.0" y="345.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="477.0" y="360.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">no harm to people</text>
+<text x="371.0" y="385.0" font-size="11" fill="#000000">Id = &quot;H-1&quot;</text>
+<text x="371.0" y="399.0" font-size="11" fill="#000000">Text = &quot;The mechanics shall not hurt</text>
+<text x="371.0" y="413.0" font-size="11" fill="#000000">anyone in normal use, when a bag is</text>
+<text x="371.0" y="427.0" font-size="11" fill="#000000">changed or when the plate is jammed.&quot;</text>
+<text x="719.0" y="345.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="719.0" y="360.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">container selector</text>
+<text x="613.0" y="385.0" font-size="11" fill="#000000">Id = &quot;S-1&quot;</text>
+<text x="613.0" y="399.0" font-size="11" fill="#000000">Text = &quot;The firmware shall drive the two</text>
+<text x="613.0" y="413.0" font-size="11" fill="#000000">servo motors so that the object falls into</text>
+<text x="613.0" y="427.0" font-size="11" fill="#000000">the chosen compartment.&quot;</text>
+<polyline points="481.5,275.0 477.0,266.0 472.5,275.0" fill="none" stroke="#000000"/>
+<text x="485.0" y="286.0" font-size="11" fill="#000000">«deriveReqt»</text>
 </g></svg>

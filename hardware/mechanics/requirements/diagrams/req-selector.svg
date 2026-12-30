@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="358" viewBox="0 0 1010 358" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<title>req [Package] MechanicsRequirements [Container selector]</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="4" y="4" width="1002" height="350" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<path d="M4,26H339L349,16V4" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="12.0" y="19" font-size="12" xml:space="preserve" font-weight="bold">req</text>
+<text x="30.7" y="19" font-size="12" xml:space="preserve"> [Package] MechanicsRequirements </text>
+<text x="226.1" y="19" font-size="12" xml:space="preserve">[ Container selector ]</text>
+<g transform="translate(28,50)">
+<rect x="327.0" y="0.0" width="300.0" height="95.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M327.0,43.0h300.0" stroke="#000000"/>
+<rect x="0.0" y="157.0" width="228.0" height="123.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M0.0,200.0h228.0" stroke="#000000"/>
+<rect x="242.0" y="157.0" width="228.0" height="109.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M242.0,200.0h228.0" stroke="#000000"/>
+<rect x="484.0" y="157.0" width="228.0" height="123.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M484.0,200.0h228.0" stroke="#000000"/>
+<rect x="726.0" y="157.0" width="228.0" height="123.0" rx="0" fill="#fffde7" stroke="#000000" stroke-width="1"/>
+<path d="M726.0,200.0h228.0" stroke="#000000"/>
+<polyline points="114.0,157.0 114.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="356.0,157.0 356.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="598.0,157.0 598.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="840.0,157.0 840.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="114.0,127.0 840.0,127.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="477.0,127.0 477.0,95.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<text x="477.0" y="17.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="477.0" y="32.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">container selector</text>
+<text x="335.0" y="57.0" font-size="11" fill="#000000">Id = &quot;S-1&quot;</text>
+<text x="335.0" y="71.0" font-size="11" fill="#000000">Text = &quot;The firmware shall drive the two servo motors so</text>
+<text x="335.0" y="85.0" font-size="11" fill="#000000">that the object falls into the chosen compartment.&quot;</text>
+<text x="114.0" y="174.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="114.0" y="189.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">one position per compartment</text>
+<text x="8.0" y="214.0" font-size="11" fill="#000000">Id = &quot;S-2&quot;</text>
+<text x="8.0" y="228.0" font-size="11" fill="#000000">Text = &quot;Each compartment shall have one</text>
+<text x="8.0" y="242.0" font-size="11" fill="#000000">fixed pair of angles: one for turning and</text>
+<text x="8.0" y="256.0" font-size="11" fill="#000000">one for tilting. The two turning angles shall</text>
+<text x="8.0" y="270.0" font-size="11" fill="#000000">be 90 degrees apart.&quot;</text>
+<text x="356.0" y="174.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="356.0" y="189.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">level before turning</text>
+<text x="250.0" y="214.0" font-size="11" fill="#000000">Id = &quot;S-3&quot;</text>
+<text x="250.0" y="228.0" font-size="11" fill="#000000">Text = &quot;The plate shall go back to level</text>
+<text x="250.0" y="242.0" font-size="11" fill="#000000">after each object and shall never turn while</text>
+<text x="250.0" y="256.0" font-size="11" fill="#000000">it is tilted.&quot;</text>
+<text x="598.0" y="174.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="598.0" y="189.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">smooth movement</text>
+<text x="492.0" y="214.0" font-size="11" fill="#000000">Id = &quot;S-4&quot;</text>
+<text x="492.0" y="228.0" font-size="11" fill="#000000">Text = &quot;Each movement shall speed up</text>
+<text x="492.0" y="242.0" font-size="11" fill="#000000">evenly and brake evenly, within the times</text>
+<text x="492.0" y="256.0" font-size="11" fill="#000000">of the calculation: 0.60 s to turn and 0.55 s</text>
+<text x="492.0" y="270.0" font-size="11" fill="#000000">to tilt.&quot;</text>
+<text x="840.0" y="174.0" font-size="12" text-anchor="middle" fill="#000000">«requirement»</text>
+<text x="840.0" y="189.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#000000">chosen by command</text>
+<text x="734.0" y="214.0" font-size="11" fill="#000000">Id = &quot;S-5&quot;</text>
+<text x="734.0" y="228.0" font-size="11" fill="#000000">Text = &quot;The selector shall take the number</text>
+<text x="734.0" y="242.0" font-size="11" fill="#000000">of the compartment as a command from</text>
+<text x="734.0" y="256.0" font-size="11" fill="#000000">outside. The proof of concept may go</text>
+<text x="734.0" y="270.0" font-size="11" fill="#000000">through all four in a loop.&quot;</text>
+<polyline points="481.5,104.0 477.0,95.0 472.5,104.0" fill="none" stroke="#000000"/>
+<text x="485.0" y="115.0" font-size="11" fill="#000000">«deriveReqt»</text>
+</g></svg>
