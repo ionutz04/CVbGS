@@ -1,5 +1,5 @@
 package MechanicsRequirements {
-	doc /* What the mechanics of the sorting bin must do. The ids are used in the diagrams, the table and later in the tests. */
+	doc /* What the mechanics of the sorting bin and the firmware that moves it must do. The ids are used in the diagrams, the table and later in the tests. */
 
 	private import RequirementDerivation::*;
 
@@ -64,6 +64,19 @@ package MechanicsRequirements {
 		requirement <'H-4'> 'spilled liquid' { doc /* 0.5 L of water poured onto the plate (an open full bottle) shall not reach the motors. */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::test; }
 	}
 
+	package Selector {
+		requirement <'S-1'> 'container selector' { doc /* The firmware shall drive the two servo motors so that the object falls into the chosen compartment. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::demonstration; }
+		requirement <'S-2'> 'one position per compartment' { doc /* Each compartment shall have one fixed pair of angles: one for turning and one for tilting. The two turning angles shall be 90 degrees apart. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::inspection; }
+		requirement <'S-3'> 'level before turning' { doc /* The plate shall go back to level after each object and shall never turn while it is tilted. */ attribute origin : Origin = Origin::given; attribute method : Method = Method::test; }
+		requirement <'S-4'> 'smooth movement' { doc /* Each movement shall speed up evenly and brake evenly, within the times of the calculation: 0.60 s to turn and 0.55 s to tilt. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
+		requirement <'S-5'> 'chosen by command' { doc /* The selector shall take the number of the compartment as a command from outside. The proof of concept may go through all four in a loop. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
+		requirement <'S-6'> 'calibration' { doc /* The level and the angles of the compartments shall be found with a helper program and set in one place, also after a servo horn was taken off. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::demonstration; }
+		requirement <'S-7'> 'range of the servo' { doc /* All angles sent to a servo motor shall stay between 0 and 180 degrees. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::inspection; }
+		requirement <'S-8'> 'no contact' { doc /* The plate shall not touch the fork, the disc, the guide ring or the hub at any angle that the firmware uses. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
+		requirement <'S-9'> 'safe start' { doc /* After power on, the plate shall go to level before it turns. */ attribute origin : Origin = Origin::added; attribute method : Method = Method::test; }
+		requirement <'S-10'> 'time to fall' { doc /* The plate shall stay tilted for at least 1.5 s, so that the object slides off and falls. */ attribute origin : Origin = Origin::proposed; attribute method : Method = Method::test; }
+	}
+
 	#derivation connection { end #original ::> 'sorting mechanics'; end #derive ::> Mechanism::'right compartment'; }
 	#derivation connection { end #original ::> 'sorting mechanics'; end #derive ::> Capacity::'20 litres in four compartments'; }
 	#derivation connection { end #original ::> 'sorting mechanics'; end #derive ::> Bags::'own bag per compartment'; }
@@ -97,4 +110,14 @@ package MechanicsRequirements {
 	#derivation connection { end #original ::> Safety::'no harm to people'; end #derive ::> Safety::'limited force'; }
 	#derivation connection { end #original ::> Safety::'no harm to people'; end #derive ::> Safety::'no sharp edges'; }
 	#derivation connection { end #original ::> Safety::'no harm to people'; end #derive ::> Safety::'spilled liquid'; }
+	#derivation connection { end #original ::> 'sorting mechanics'; end #derive ::> Selector::'container selector'; }
+	#derivation connection { end #original ::> Selector::'container selector'; end #derive ::> Selector::'one position per compartment'; }
+	#derivation connection { end #original ::> Selector::'container selector'; end #derive ::> Selector::'level before turning'; }
+	#derivation connection { end #original ::> Selector::'container selector'; end #derive ::> Selector::'smooth movement'; }
+	#derivation connection { end #original ::> Selector::'container selector'; end #derive ::> Selector::'chosen by command'; }
+	#derivation connection { end #original ::> Selector::'one position per compartment'; end #derive ::> Selector::'calibration'; }
+	#derivation connection { end #original ::> Selector::'one position per compartment'; end #derive ::> Selector::'range of the servo'; }
+	#derivation connection { end #original ::> Selector::'one position per compartment'; end #derive ::> Selector::'no contact'; }
+	#derivation connection { end #original ::> Selector::'level before turning'; end #derive ::> Selector::'safe start'; }
+	#derivation connection { end #original ::> Selector::'level before turning'; end #derive ::> Selector::'time to fall'; }
 }
