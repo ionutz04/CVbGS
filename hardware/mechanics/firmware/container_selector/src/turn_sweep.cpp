@@ -1,10 +1,11 @@
+// Turns servo 1 from 0 to 180 degrees and back in steps, to find the angles of the compartments
 #include <Arduino.h>
 #include <Servo.h>
 
 const uint8_t TURN_PIN = 9;   // Servo 1: turns the plate
 const uint8_t TILT_PIN = 10;  // Servo 2: tilts the plate
 
-const int LEVEL = 180;        // servo 2 angle at which the plate is level
+const int LEVEL = 90;         // servo 2 angle at which the plate is level
 const int TILT = 50;          // tilt from level, held during the whole test
 const int STEP = 15;          // degrees per move
 const unsigned long STEP_DELAY = 1000;  // ms between moves

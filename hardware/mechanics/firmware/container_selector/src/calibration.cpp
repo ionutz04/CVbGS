@@ -1,11 +1,11 @@
-
+// Moves servo 2 slowly to an angle typed in the serial monitor, to find the level of the plate
 #include <Arduino.h>
 #include <Servo.h>
 
 const uint8_t TILT_PIN = 10;
 
 Servo tiltServo;
-int angle = 155;  // start position
+int angle = 90;  // start position, the level of the plate
 
 void setup() {
   Serial.begin(9600);

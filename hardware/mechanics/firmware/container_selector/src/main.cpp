@@ -7,9 +7,9 @@ const uint8_t TILT_PIN = 10; // Servo 2: tilts the plate to one side
 // Angles in degrees, always between 0 and 180
 const int TURN_A = 15;  // plate over compartments 1 and 2
 const int TURN_B = 105; // plate over compartments 3 and 4
-const int LEVEL = 90;  // plate level; set to 90 after moving the horn of servo 2
-const int TILT_LEFT = 170;    // tilt to each side
-const int TILT_RIGHT = 10; 
+const int LEVEL = 90;   // plate level
+const int TILT_LEFT = 170; // compartments 1 and 3
+const int TILT_RIGHT = 10; // compartments 2 and 4
 
 // Times in milliseconds
 const unsigned long TURN_TIME = 600;
@@ -68,7 +68,6 @@ void moveTo(Servo &servo, int &current, int target, unsigned long duration)
 
 void sendToContainer(const Compartment &c)
 {
-
     moveTo(tiltServo, tiltAngle, LEVEL, TILT_TIME); // never turn while tilted
     moveTo(turnServo, turnAngle, c.turn, TURN_TIME);
     delay(SETTLE_TIME);
